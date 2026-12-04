@@ -11,32 +11,40 @@ To create orthographic view of given 3D model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
+```
+* Open Autodesk Fusion 360 and create a new design.
 
-### STEP-1:
-Open Fusion 360 and select file and click new file
+* Select the XY Plane and create a sketch.
 
-### STEP-2:
-Select sketch option and choose create sketch
+* Draw the base flange profile using the Line, Circle and Arc tools.
 
-### STEP-3: 
-1. Create the sketch using circle, line, trim operations as shown in figure
-2. Apply finish sketch 
+* Use the Extrude command to give thickness to the base flange.
 
-### STEP-4:
- Use the extrude option to convert the 2D to 3D.
+* Create a sketch on the top face and draw the central circular profile.
 
-### STEP-5:
-Switch to drawing mode from design mode 
-          
-### STEP-6:
-1. Select the base view and position the model to project from base view 
-2. Select the projected view to generate orthographic projections
+* Use Extrude to create the raised cylindrical boss.
+
+* Draw a smaller concentric circle on the boss and use the Extrude Cut command to create the central hole.
+
+* Create circular sketches at the required positions on the base flange.
+
+* Use Extrude Cut to create the mounting holes.
+
+* Create triangular sketches on the sides of the central boss.
+
+* Use the Extrude command to create supporting ribs.
+
+* Apply Fillet to the required edges to obtain smooth corners.
+
+* Check the model from different views and save the design.
+```
 
 ## INPUT
-![image](https://user-images.githubusercontent.com/113594316/199408705-ed302b2a-90c3-41c0-9cc4-791a93366e2a.png)
+<img width="1920" height="1080" alt="Screenshot (33)" src="https://github.com/user-attachments/assets/b5cc1a6d-03ef-47d4-a8f4-2d7137aabfd3" />
 
 ## OUTPUT
 
+<img width="945" height="672" alt="image" src="https://github.com/user-attachments/assets/bd6bc66e-a86e-4ae0-94be-ecad48e966cb" />
 
 ## RESULT:
 Thus, the given 3D model is converted into orthographic view.
